@@ -44,7 +44,7 @@ public class User implements Serializable {
     private String userProfile;
 
     /**
-     * 用户角色：user/admin
+     * 用户角色：use  r/admin
      */
     private String userRole;
 
