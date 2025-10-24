@@ -1,7 +1,7 @@
 package com.wxk.wxkpicturebackend.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.wxk.wxkpicturebackend.model.dto.picture.Picture;
+import com.wxk.wxkpicturebackend.model.entity.Picture;
 import com.wxk.wxkpicturebackend.service.PictureService;
 import com.wxk.wxkpicturebackend.mapper.PictureMapper;
 import org.springframework.stereotype.Service;

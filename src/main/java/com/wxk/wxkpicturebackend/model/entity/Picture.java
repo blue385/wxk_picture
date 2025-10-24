@@ -1,4 +1,4 @@
-package com.wxk.wxkpicturebackend.model.dto.picture;
+package com.wxk.wxkpicturebackend.model.entity;
 
 import com.baomidou.mybatisplus.annotation.*;
 import lombok.Data;

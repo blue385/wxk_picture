@@ -1,6 +1,6 @@
 package com.wxk.wxkpicturebackend.service;
 
-import com.wxk.wxkpicturebackend.model.dto.picture.Picture;
+import com.wxk.wxkpicturebackend.model.entity.Picture;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
